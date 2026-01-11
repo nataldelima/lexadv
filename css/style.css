@@ -367,13 +367,18 @@ nav a.active:after {
     flex-shrink: 0;
 }
 
-.contact-form input, .contact-form textarea {
+.contact-form input, .contact-form textarea, .contact-form select {
     width: 100%;
     padding: 15px;
     margin-bottom: 20px;
     border: 1px solid var(--border-color);
+    background-color: #fff;
     border-radius: 4px;
     font-family: 'Georgia', serif;
+}
+
+.contact-form select:has(option:disabled:checked) {
+    color: #777;
 }
 
 .contact-form textarea {
